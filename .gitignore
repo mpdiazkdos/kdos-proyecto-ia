@@ -1,6 +1,5 @@
-﻿node_modules/
-dist/
-.vscode/
-.DS_Store
+﻿node_modules
+dist
+.vscode
 .env
-.env.*
+.DS_Store
